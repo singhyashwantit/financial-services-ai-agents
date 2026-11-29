@@ -1,0 +1,1 @@
+The executable baseline tests are included in the Colab notebook. A standalone pytest package is planned as a subsequent increment.\n
